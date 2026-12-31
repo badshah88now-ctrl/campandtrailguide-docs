@@ -1,36 +1,36 @@
 site_name: CampAndTrailGuide Docs
-site_url: https://campandtrailguide.com/
+site_description: Practical camping guides for beginners - tents, gear, safety and camp cooking.
+site_url: https://campandtrailguide-docs.readthedocs.io/en/latest/
+use_directory_urls: true
 nav:
   - Home: index.md
-  - Camping in Virginia: virginia-camping.md
-  - Pack Light for a Weekend Hike: pack-light-weekend-hike.md
-  - Sunrise Hikes: sunrise-hikes.md
-  - Van Camping: van-camping.md
-  - Camping in a Pop-Up Camper: popup-camper.md
-  - How to Read Trail Markers and Blazes: trail-markers.md
-  - "Teardrop Trailer Camping: A First-Timer's Guide": teardrop-trailer.md
-  - "Camping in a Truck Bed: A Beginner's Guide": truck-bed-camping.md
-  - How to Find a Campsite Last Minute: last-minute-campsite.md
-  - "Camping in a Storm: When to Stay and When to Leave": storm-camping.md
-  - Group Camping Meals: group-camping-meals.md
-  - "Blister Care on a Hike": blister-care.md
-  - Tick Safety: tick-safety.md
-  - How to Cross a Stream Safely While Hiking: stream-crossing.md
-  - Sun Protection While Camping: sun-protection.md
-  - Rocky Ground Tent: rocky-ground-tent.md
-  - How to Choose Fire Starters for a Reliable Campfire: fire-starters.md
-  - How to Protect Camp Food from Ants and Insects: food-ants.md
-  - How to Choose an Emergency Whistle and Signal for Help: emergency-whistle.md
-  - How to Build a Small Tent and Gear Repair Kit: repair-kit.md
-  - How to Choose an Insulated Water Bottle for Camping and Hiking: insulated-bottle.md
-  - Camp Spice Kit: spice-kit.md
-  - Warm Beanie: warm-beanie.md
-  - Hydration Reservoir: hydration-reservoir.md
-  - Hip Pack vs Daypack: hip-pack.md
-  - Sun Hat: sun-hat.md
-  - How to Use a Camp Shower Bag Without Wasting Water: camp-shower.md
-  - Emergency Blankets for Camping: emergency-blanket.md
-  - Camp Canopy: camp-canopy.md
-  - Camp Flask: camp-flask.md
-  - Campfire Popcorn Poppers: popcorn-popper.md
+  - Tent Care: tent-care.md
+  - Sleeping Pads: sleeping-pads.md
+  - Camp Stoves: camp-stoves.md
+  - Water Filtration: water-filtration.md
+  - Headlamps: headlamps.md
+  - Hammock Camping: hammock-camping.md
+  - Rain Gear: rain-gear.md
+  - First Aid Kit: first-aid-kit.md
+  - Camp Chairs: camp-chairs.md
+  - Coolers and Ice: coolers.md
+  - Backpack Fitting: backpack-fitting.md
+  - Firestarters: firestarters.md
+  - Bug Protection: bug-protection.md
+  - Camp Lanterns: lanterns.md
+  - Tent Footprints: tent-footprints.md
+  - Camp Kitchens: camp-kitchens.md
+  - Trekking Poles: trekking-poles.md
+  - Solar Chargers: solar-chargers.md
+  - Winter Sleeping Bags: winter-sleeping-bags.md
+  - Camping with Dogs: camping-with-dogs.md
+  - Beach Camping: beach-camping.md
+  - Campfire Safety: campfire-safety.md
+  - Tent Stakes: tent-stakes.md
+  - Camp Showers: camp-showers.md
+  - Kayak Camping: kayak-camping.md
+  - Camp Blankets: camp-blankets.md
+  - Trail Maps: trail-maps.md
+  - Camp Popcorn: camp-popcorn.md
+  - Fire Blankets: fire-blanket.md
 theme: readthedocs
